@@ -2,8 +2,8 @@
 
 City Pulse is an AI-powered decision intelligence platform for urban data. It unifies real NYC traffic, 311 complaint, air quality, and public health data into a single BigQuery warehouse, then layers a Gemini-powered conversational interface on top — so users can ask plain-English questions and get live, data-backed answers, forecasts, and automatically detected anomalies. When the system finds a problem, it autonomously creates and routes an incident ticket, closing the loop from insight to action.
 
-**Live demo:** [add your published Cloud Run URL here]
-**Demo video:** [add your demo video link here]
+**Live demo:** https://city-pulse-81870332996.asia-southeast1.run.app
+**Demo video:** https://drive.google.com/file/d/1OUWOTtCoe867JDdE5EjQAtnR7g_i0tBK/view?usp=sharing
 
 ---
 
