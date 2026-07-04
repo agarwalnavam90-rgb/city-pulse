@@ -1,0 +1,47 @@
+pollutant,unit,geo_type,borough,time_period,start_date,value
+Nitrogen dioxide (NO2),ppb,Borough,BRONX,Annual Average 2023,2023-01-01,15.76
+Nitrogen dioxide (NO2),ppb,Borough,MANHATTAN,Summer 2023,2023-06-01,16.75
+Nitrogen dioxide (NO2),ppb,Borough,BRONX,Summer 2016,2016-06-01,14.92
+Ozone (O3),ppb,Borough,QUEENS,Summer 2017,2017-06-01,30.83
+Ozone (O3),ppb,Borough,QUEENS,Summer 2022,2022-06-01,34.46
+Nitrogen dioxide (NO2),ppb,Borough,QUEENS,Annual Average 2023,2023-01-01,15.47
+Ozone (O3),ppb,Borough,BRONX,Summer 2023,2023-06-01,33.22
+Ozone (O3),ppb,Borough,QUEENS,Summer 2023,2023-06-01,36.99
+Fine particles (PM2.5),mcg/m3,Borough,BRONX,Summer 2023,2023-06-01,9.29
+Fine particles (PM2.5),mcg/m3,Borough,BROOKLYN,Summer 2023,2023-06-01,8.78
+Ozone (O3),ppb,Borough,BROOKLYN,Summer 2023,2023-06-01,36.81
+Fine particles (PM2.5),mcg/m3,Borough,STATEN ISLAND,Summer 2023,2023-06-01,8.38
+Nitrogen dioxide (NO2),ppb,Borough,BROOKLYN,Summer 2023,2023-06-01,12.52
+Nitrogen dioxide (NO2),ppb,Borough,STATEN ISLAND,Summer 2023,2023-06-01,9.29
+Fine particles (PM2.5),mcg/m3,Borough,MANHATTAN,Summer 2023,2023-06-01,9.34
+Ozone (O3),ppb,Borough,MANHATTAN,Summer 2023,2023-06-01,30.17
+Nitrogen dioxide (NO2),ppb,Citywide,NEW YORK CITY,Summer 2023,2023-06-01,11.87
+Ozone (O3),ppb,Citywide,NEW YORK CITY,Summer 2023,2023-06-01,35.54
+Fine particles (PM2.5),mcg/m3,Citywide,NEW YORK CITY,Summer 2023,2023-06-01,8.81
+Fine particles (PM2.5),mcg/m3,Borough,QUEENS,Summer 2023,2023-06-01,8.79
+Nitrogen dioxide (NO2),ppb,Borough,QUEENS,Summer 2023,2023-06-01,11.55
+Ozone (O3),ppb,Borough,STATEN ISLAND,Summer 2023,2023-06-01,35.00
+Nitrogen dioxide (NO2),ppb,Borough,BRONX,Summer 2023,2023-06-01,12.82
+Nitrogen dioxide (NO2),ppb,Borough,BROOKLYN,Winter 2022-23,2022-12-01,21.93
+Nitrogen dioxide (NO2),ppb,Borough,STATEN ISLAND,Annual Average 2023,2023-01-01,12.72
+Fine particles (PM2.5),mcg/m3,Borough,BROOKLYN,Annual Average 2023,2023-01-01,6.73
+Fine particles (PM2.5),mcg/m3,Borough,QUEENS,Annual Average 2023,2023-01-01,6.63
+Nitrogen dioxide (NO2),ppb,Borough,BROOKLYN,Annual Average 2023,2023-01-01,16.62
+Nitrogen dioxide (NO2),ppb,Citywide,NEW YORK CITY,Annual Average 2023,2023-01-01,15.51
+Fine particles (PM2.5),mcg/m3,Citywide,NEW YORK CITY,Annual Average 2023,2023-01-01,6.66
+Nitrogen dioxide (NO2),ppb,Borough,MANHATTAN,Annual Average 2023,2023-01-01,19.52
+Fine particles (PM2.5),mcg/m3,Borough,BRONX,Annual Average 2023,2023-01-01,6.90
+Fine particles (PM2.5),mcg/m3,Borough,STATEN ISLAND,Annual Average 2023,2023-01-01,6.24
+Fine particles (PM2.5),mcg/m3,Borough,MANHATTAN,Annual Average 2023,2023-01-01,7.31
+Nitrogen dioxide (NO2),ppb,Borough,QUEENS,Winter 2022-23,2022-12-01,19.33
+Fine particles (PM2.5),mcg/m3,Borough,QUEENS,Winter 2022-23,2022-12-01,6.05
+Fine particles (PM2.5),mcg/m3,Borough,MANHATTAN,Winter 2022-23,2022-12-01,7.20
+Fine particles (PM2.5),mcg/m3,Borough,BRONX,Winter 2022-23,2022-12-01,6.59
+Nitrogen dioxide (NO2),ppb,Borough,BRONX,Winter 2022-23,2022-12-01,19.74
+Fine particles (PM2.5),mcg/m3,Borough,STATEN ISLAND,Winter 2022-23,2022-12-01,5.52
+Nitrogen dioxide (NO2),ppb,Borough,STATEN ISLAND,Winter 2022-23,2022-12-01,17.32
+Fine particles (PM2.5),mcg/m3,Citywide,NEW YORK CITY,Winter 2022-23,2022-12-01,6.15
+Nitrogen dioxide (NO2),ppb,Citywide,NEW YORK CITY,Winter 2022-23,2022-12-01,19.82
+Fine particles (PM2.5),mcg/m3,Borough,BROOKLYN,Winter 2022-23,2022-12-01,6.26
+Nitrogen dioxide (NO2),ppb,Borough,MANHATTAN,Winter 2022-23,2022-12-01,22.57
+Fine particles (PM2.5),mcg/m3,Citywide,NEW YORK CITY,Summer 2022,2022-06-01,6.45
